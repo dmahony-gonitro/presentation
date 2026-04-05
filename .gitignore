@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-final/
+.firebase/
+.DS_Store
+*.bak
+Nitro Software Logo Kit - JAN 2025.zip

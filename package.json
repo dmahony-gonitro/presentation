@@ -1,0 +1,22 @@
+{
+  "name": "presentation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "slidev slides.md --open",
+    "build": "slidev build slides.md --base /context-is-everything/ --out dist",
+    "export": "slidev export slides.md",
+    "stage": "npm run build && rm -rf dist-final && mkdir -p dist-final/context-is-everything && cp -r dist/* dist-final/context-is-everything/",
+    "deploy": "npm run stage && firebase deploy --only hosting"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@slidev/cli": "^52.14.1",
+    "@slidev/theme-default": "^0.25.0",
+    "@slidev/theme-seriph": "^0.25.0"
+  }
+}
